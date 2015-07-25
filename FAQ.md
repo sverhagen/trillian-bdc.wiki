@@ -14,7 +14,7 @@ Here are some frequently-asked questions
 ---
 
 
-**Question**: Why do I keep getting popups saying: "`File could not be opened: `_..._`\birthdays.xml`", or: "`File could not be written`"?
+**Question**: Why do I keep getting popups saying: "`File could not be opened: `*...*`\birthdays.xml`", or: "`File could not be written`"?
 
 **Answer**: There are reports of this happening for users with uncommon characters in the name of their Trillian profile (let's say "non-Western characters"); try changing that. Of course the particular file location should be writable, but that's not typically a problem with the Trillian profile folder
 
