@@ -1,0 +1,1 @@
+Keep track of your friends' birthdays. BDC is a plugin for Trillian.
