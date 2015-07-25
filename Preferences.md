@@ -1,4 +1,4 @@
-## Preferences ##
+# Preferences #
 
 The preferences dialog for this plugin can be found through the Trillian Preferences, then "Plugins", find "Birthday Calender" in your list of installed plugins, highlight it, click the "Change" button.
 
