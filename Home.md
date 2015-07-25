@@ -1,9 +1,4 @@
-Keep track of your friends' birthdays. BDC is a plugin for Trillian.
-
 Keep track of your friends' birthdays. BDC is a plugin for [Trillian](https://www.trillian.im/).
-
-| [Download here](https://code.google.com/p/trillian-bdc/downloads/list) | [Docs here](Usage) |
-|:-----------------------------------------------------------------------|:----------------------|
 
 This plugin does not send cards or flowers on contacts's birthdays, nor does it apologize on your behalf when you forget about birthdays after all.
 
