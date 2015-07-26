@@ -24,4 +24,4 @@ Here are some frequently-asked questions
 
 **Question**: Can I backup the data of this plugin?
 
-**Answer**: Yes, look for `birthdays.xml` in your Trillian profile folder and store a copy of it, that's all. You may find your profile folder here: `C:\Users\`_<user name>_`\AppData\Roaming\Trillian\users\`_<profile name>_`\`. However, you may have overridden this file location
+**Answer**: Yes, look for `birthdays.xml` in your Trillian profile folder and store a copy of it, that's all. You may find your profile folder here: `C:\Users\`*<user name>*`\AppData\Roaming\Trillian\users\`*<profile name>*`\`. However, you may have overridden this file location
